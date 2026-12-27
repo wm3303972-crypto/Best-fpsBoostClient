@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "fpsbooster",
+  "version": "${version}",
+  "name": "FPS-BOOSTER",
+  "description": "A lightweight client-side performance and customization menu.",
+  "authors": ["FPS-BOOSTER"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/fpsbooster/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.fpsbooster.FpsBoosterClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
